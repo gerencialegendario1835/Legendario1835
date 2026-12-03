@@ -16,9 +16,9 @@ Es un sitio estático: HTML, CSS y JavaScript sin compilar. No hace falta instal
 
 ## Dónde está publicado
 
-En Vercel, conectado a este repositorio, con el dominio **www.legendario1835.co**. El dominio está registrado en Squarespace y apunta a Vercel con un registro A y un CNAME; la renovación sigue cobrándose en Squarespace.
+En Vercel, conectado a este repositorio, con el dominio **www.legendario1835.com**. El dominio apunta a Vercel con un registro A y un CNAME; su DNS se administra en Google Cloud DNS, donde también están los registros del correo de Google Workspace.
 
-El correo de la empresa, `comercio@legendario1835.com`, está en otro dominio y no depende de esta configuración.
+El correo de la empresa, `comercio@legendario1835.com`, usa el mismo dominio a través de Google Workspace. Sus registros MX y TXT viven en esa misma zona DNS y no deben tocarse al cambiar la web.
 
 ## Cómo cambiar cosas
 
