@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://legendario1835.com/sitemap.xml
+Sitemap: https://www.legendario1835.co/sitemap.xml

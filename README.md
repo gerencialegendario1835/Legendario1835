@@ -11,9 +11,14 @@ Es un sitio estático: HTML, CSS y JavaScript sin compilar. No hace falta instal
 | `index.html` | La página completa: estructura, estilos y JavaScript. Es el único archivo que hay que tocar para cambiar textos, precios o fotos. |
 | `temporadas.css` | Decoración por época del año: Navidad, Halloween, San Valentín, Aniversario. Es independiente del diseño base. |
 | `img/` | Fotos de producto y de finca en WebP, las ramas y la guirnalda de Navidad en SVG, los iconos y la portada para compartir. |
-| `_redirects`, `_headers` | Para Cloudflare Pages: manda el `www` al dominio sin www y controla la caché. |
-| `.htaccess` | Lo mismo, para alojamientos Apache como Hostinger. |
+| `vercel.json` | Controla la caché del navegador: las imágenes se guardan un año, el HTML nunca, para que los cambios se vean en cuanto se publican. |
 | `robots.txt`, `sitemap.xml` | Para buscadores. |
+
+## Dónde está publicado
+
+En Vercel, conectado a este repositorio, con el dominio **www.legendario1835.co**. El dominio está registrado en Squarespace y apunta a Vercel con un registro A y un CNAME; la renovación sigue cobrándose en Squarespace.
+
+El correo de la empresa, `comercio@legendario1835.com`, está en otro dominio y no depende de esta configuración.
 
 ## Cómo cambiar cosas
 
