@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Legendario 1835 — Café colombiano de especialidad</title>
+<meta name="description" content="Café colombiano de especialidad, elegido lote por lote y tostado en origen en Ibagué, Tolima. Castillo Tradición 1835 y microlotes de cosecha.">
+<meta name="theme-color" content="#140C0A">
+<link rel="canonical" href="https://legendario1835.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Legendario 1835">
+<meta property="og:title" content="Legendario 1835 — Café colombiano de especialidad">
+<meta property="og:description" content="Elegido lote por lote y tostado en origen en Ibagué, Tolima.">
+<meta property="og:image" content="https://legendario1835.com/img/portada-social.jpg">
+<meta property="og:url" content="https://legendario1835.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300..600&display=swap">
+<link rel="stylesheet" href="temporadas.css">
+<style>
+/* base que antes ponía el visor de artefactos */
+:root{color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0}
+img{max-width:100%}
+[hidden]{display:none!important}
+</style>
+</head>
+<!-- Temporada activa para todos los visitantes: añade la clase aquí.
+     Opciones: temp-navidad, temp-halloween, temp-sanvalentin, temp-aniversario
+     Ejemplo:  <body class="temp-navidad">                                      -->
+<body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<style>
+/* Layout: fondo casi negro con un solo acento dorado; portada de foto a sangre con menú superpuesto,
+   carrusel de cafés, bandas de foto con paralaje y revelado suave al bajar. */
+:root{
+  color-scheme: dark;
+  --night:#140C0A;
+  --panel:#1F1411;
+  --burgundy:#5C1F1F;
+  --gold:#E0A93B;
+  --gold-soft:#C68F2C;
+  --cream:#F5EBDB;
+  --muted:#C9B8A2;
+  --line:rgba(245,235,219,.16);
+  --display:"Cormorant Garamond","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --body:"Outfit","Segoe UI",system-ui,sans-serif;
+  --gl:max(20px, env(safe-area-inset-left, 0px));
+  --gr:max(20px, env(safe-area-inset-right, 0px));
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--night);color:var(--cream);font-family:var(--body);font-weight:300;font-size:17px;line-height:1.6;overflow-x:hidden}
+img{display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1200px;margin-inline:auto;padding-left:var(--gl);padding-right:var(--gr)}
+h1,h2,h3{font-family:var(--display);font-weight:600;margin:0;text-wrap:balance;line-height:1.02}
+p{margin:0}
+.gold{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 28px;border-radius:999px;border:1px solid var(--gold);background:var(--gold);color:var(--night);font:500 15px var(--body);letter-spacing:.02em;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.btn:hover{background:transparent;color:var(--gold);transform:translateY(-2px)}
+.btn.line{background:transparent;color:var(--cream);border-color:var(--cream)}
+.btn.line:hover{background:var(--cream);color:var(--night)}
+
+/* revelado: solo se activa si el script corre */
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.12s}.js .rv.d2{transition-delay:.24s}.js .rv.d3{transition-delay:.36s}
+
+/* menú */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top, 0px);z-index:20;background:var(--night)}
+.nav{position:fixed;top:env(safe-area-inset-top, 0px);left:0;right:0;z-index:19;transition:background .35s, border-color .35s;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(20,12,10,.94);border-bottom-color:var(--line);backdrop-filter:blur(8px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;padding-block:10px}
+.nav img{height:58px;width:auto;transition:height .35s}
+.nav.solid img{height:46px}
+.nav ul{display:flex;flex-wrap:wrap;gap:0 26px;list-style:none;margin:0;padding:0;font-size:15px;font-weight:400}
+.nav li a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;position:relative}
+.nav li a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav li a:hover::after{transform:scaleX(1)}
+.nav .btn{min-height:42px;padding:0 20px;font-size:14px}
+
+/* portada */
+.hero{position:relative;min-height:clamp(600px,88vh,820px);display:flex;align-items:flex-end;overflow:hidden;background:var(--night)}
+.hero .bg{position:absolute;inset:-6% 0 0;z-index:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;animation:kb 26s ease-in-out infinite alternate;will-change:transform}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg, rgba(20,12,10,.72) 0%, rgba(20,12,10,.18) 34%, rgba(20,12,10,.62) 68%, var(--night) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-block:150px 72px}
+.hero .over{font-family:var(--display);font-style:italic;font-size:1.35rem;color:var(--gold)}
+.hero h1{font-size:clamp(3rem,8vw,6.6rem);font-weight:600;max-width:13ch;margin-top:10px;letter-spacing:-0.01em}
+.hero .lede{max-width:46ch;margin-top:22px;font-size:clamp(1.02rem,1.4vw,1.2rem);color:var(--cream)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.h1l{display:block;overflow:hidden;padding-bottom:.16em;margin-bottom:-.16em}
+.h1l span{display:block;animation:up 1.1s cubic-bezier(.2,.8,.2,1) both}
+.h1l:nth-child(2) span{animation-delay:.14s}.h1l:nth-child(3) span{animation-delay:.28s}
+@keyframes up{from{transform:translateY(155%)}to{transform:none}}
+
+/* cifras */
+.facts{border-block:1px solid var(--line);background:var(--panel)}
+.facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:0}
+.facts div{padding:28px 20px;text-align:center;border-left:1px solid var(--line)}
+.facts div:first-child{border-left:0}
+.facts b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(2.4rem,4.4vw,3.4rem);line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
+.facts span{font-size:14px;color:var(--muted)}
+
+/* títulos de sección */
+.sec{padding-block:96px}
+.title{text-align:center;margin-bottom:48px}
+.title h2{font-size:clamp(2.4rem,5.4vw,4.2rem);color:var(--gold)}
+.title p{max-width:54ch;margin:14px auto 0;color:var(--muted)}
+.rule{width:64px;height:1px;background:var(--gold);margin:18px auto 0}
+
+/* carrusel */
+.car{position:relative}
+.track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
+.track::-webkit-scrollbar{display:none}
+.item{flex:0 0 min(320px,82%);scroll-snap-align:start;background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .3s, transform .3s}
+.item:hover{border-color:var(--gold);transform:translateY(-6px)}
+.item .ph{aspect-ratio:4/4.4;overflow:hidden;background:#0b0706;display:grid;place-items:center}
+.item .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.item .ph.label img{object-fit:contain;padding:18px}
+.item:hover .ph img{transform:scale(1.06)}
+.item .tx{padding:20px 22px 24px;display:flex;flex-direction:column;gap:6px;flex:1}
+.item .kind{font-size:13px;color:var(--gold);font-weight:400;letter-spacing:.04em}
+.item h3{font-size:1.7rem}
+.item .desc{font-size:15px;color:var(--muted)}
+.item .row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:16px}
+.item .pr{font-family:var(--display);font-weight:600;font-size:1.9rem;line-height:1;font-variant-numeric:tabular-nums}
+.item .pr small{display:block;font:300 12.5px var(--body);color:var(--muted);margin-top:4px}
+.item .btn{min-height:44px;padding:0 20px;font-size:14px}
+.arrows{display:flex;justify-content:center;gap:12px;margin-top:28px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:transparent;color:var(--gold);cursor:pointer;display:grid;place-items:center;transition:background .25s,color .25s}
+.arrows button:hover{background:var(--gold);color:var(--night)}
+
+/* ficha */
+.ficha{background:var(--panel);border-block:1px solid var(--line)}
+.ficha .wrap{display:grid;grid-template-columns:minmax(0,.5fr) minmax(0,1.5fr);gap:40px;align-items:center;padding-block:54px}
+.ficha .shot{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.ficha .shot img{width:100%;height:auto;transition:transform .3s ease;will-change:transform}
+.ficha h2{font-size:clamp(1.9rem,3.2vw,2.6rem)}
+.ficha .who{font-family:var(--display);font-style:italic;font-size:1.12rem;color:var(--gold);margin-top:6px}
+.ficha .copy{margin-top:14px;color:var(--muted);max-width:52ch;font-size:15px}
+.bars{display:grid;gap:13px;margin-top:22px}
+.bar{display:grid;grid-template-columns:120px minmax(0,1fr) 44px;gap:14px;align-items:center;font-size:15px}
+.bar i{display:block;height:3px;background:var(--line);border-radius:3px;overflow:hidden}
+.bar i::after{content:"";display:block;height:100%;width:var(--v);background:var(--gold);transform-origin:left;transition:transform 1.4s cubic-bezier(.2,.7,.2,1) .2s}
+.js .bar i::after{transform:scaleX(0)}
+.js .in .bar i::after, .js .bar.in i::after{transform:scaleX(1)}
+.bar b{font-weight:400;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:20px 0 0;padding:0}
+.chips li{padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+
+/* origen */
+.band{position:relative;min-height:440px;display:grid;place-items:center;text-align:center;overflow:hidden}
+.band .bg{position:absolute;inset:-18% 0;z-index:0}
+.band .bg img{width:100%;height:100%;object-fit:cover;will-change:transform}
+.band::after{content:"";position:absolute;inset:0;background:rgba(20,12,10,.62);z-index:1}
+.band .wrap{position:relative;z-index:2;padding-block:80px}
+.band h2{font-size:clamp(2.6rem,6.4vw,5rem)}
+.band p{max-width:50ch;margin:18px auto 0}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:22px}
+.gal figure{margin:0;border-radius:18px;overflow:hidden;position:relative;aspect-ratio:4/3;border:1px solid var(--line)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.gal figure:hover img{transform:scale(1.07)}
+.gal figcaption{position:absolute;inset:auto 0 0;padding:36px 18px 14px;font-size:14px;background:linear-gradient(180deg,transparent,rgba(20,12,10,.88))}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:22px;margin-top:40px}
+.people div{border-top:1px solid var(--gold);padding-top:16px;color:var(--muted)}
+.people b{display:block;font-family:var(--display);font-weight:600;font-size:1.7rem;color:var(--cream);line-height:1.1}
+
+/* 1835 */
+.ano{background:var(--burgundy);overflow:hidden}
+.ano .wrap{padding-block:64px 96px}
+.big{font-family:var(--display);font-weight:700;font-size:clamp(9rem,34vw,28rem);line-height:.8;color:transparent;-webkit-text-stroke:1.5px var(--gold);white-space:nowrap;will-change:transform;user-select:none}
+.ano .txt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:24px 56px;margin-top:44px}
+.ano h2{font-size:clamp(2.2rem,4.6vw,3.6rem)}
+.ano .txt p{max-width:46ch}
+.ano .txt p + p{margin-top:14px;font-family:var(--display);font-style:italic;font-size:1.5rem;color:var(--gold)}
+
+/* pasos */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:22px;list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--panel);display:flex;flex-direction:column;gap:8px;transition:border-color .3s}
+.steps li:hover{border-color:var(--gold)}
+.steps li::before{content:counter(s);font-family:var(--display);font-weight:600;font-size:3.4rem;line-height:.9;color:var(--gold)}
+.steps b{font-family:var(--display);font-weight:600;font-size:1.6rem;line-height:1.1}
+.steps span{color:var(--muted)}
+
+/* contacto */
+.fin{background:#0D0806;border-top:1px solid var(--line)}
+.fin .wrap{padding-block:88px 36px}
+.fin h2{font-size:clamp(2.8rem,8vw,6.4rem)}
+.fin .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:32px 48px;margin-top:44px}
+.fin dl{margin:0;display:grid;gap:18px}
+.fin dt{font-size:13px;color:var(--gold);letter-spacing:.04em}
+.fin dd{margin:2px 0 0;font-size:1.15rem;font-weight:400;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;overflow-wrap:anywhere}
+.copy{min-height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font:400 13px var(--body);cursor:pointer}
+.copy:hover{border-color:var(--gold);color:var(--gold)}
+.social{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:22px 0 0;padding:0}
+.social a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-size:15px;transition:border-color .25s,color .25s}
+.social a:hover{border-color:var(--gold);color:var(--gold)}
+.foot{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;margin-top:60px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.foot img{height:60px;width:auto}
+
+/* botón flotante */
+.wa{position:fixed;z-index:18;right:calc(18px + env(safe-area-inset-right, 0px));bottom:calc(18px + env(safe-area-inset-bottom, 0px));width:58px;height:58px;border-radius:50%;background:var(--gold);color:var(--night);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.45);transition:transform .25s}
+.wa:hover{transform:scale(1.08)}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid var(--gold);animation:ring 2.6s ease-out infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.7);opacity:0}}
+
+/* área de clientes */
+.cuenta .panel{max-width:780px;margin-inline:auto;border:1px solid var(--line);border-radius:20px;background:var(--panel);padding:clamp(24px,4vw,40px)}
+.state h3{font-size:1.8rem;margin-bottom:8px}
+.muted{color:var(--muted)}
+.f{display:grid;gap:16px;margin-top:22px}
+.f .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px}
+.f label{display:grid;gap:6px;font-size:14px;color:var(--muted)}
+.f input,.f select,.f textarea{min-height:48px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#0E0907;color:var(--cream);font:400 16px var(--body)}
+.f textarea{min-height:86px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--gold);outline:none}
+.f .check,.check{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--muted)}
+.f .check input,.check input{min-height:0;width:20px;height:20px;flex:0 0 auto;margin-top:3px;accent-color:var(--gold)}
+.msg{font-size:14px;min-height:22px}
+.msg.ok{color:var(--gold)}
+.msg.bad{color:#F3A693}
+.cli{display:grid;gap:12px;margin:20px 0 24px;padding:20px;border:1px solid var(--line);border-radius:14px}
+.cli div{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px}
+.cli b{font-weight:400;color:var(--muted);min-width:120px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.acts .btn{min-height:46px;font-size:15px}
+/* administración */
+.admin{max-width:1000px;margin:44px auto 0;border:1px solid var(--gold);border-radius:20px;background:var(--panel);padding:clamp(22px,3.6vw,38px)}
+.admin h3{font-size:1.9rem;color:var(--gold)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 26px}
+.tabs button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--cream);font:400 15px var(--body);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--gold);color:var(--night);border-color:var(--gold)}
+.tbl{overflow-x:auto}
+.tbl table{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
+.tbl th,.tbl td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{font-size:13px;color:var(--gold);font-weight:400}
+.tbl td button{min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);font:400 13px var(--body);cursor:pointer}
+.tbl td button:hover{border-color:#F3A693;color:#F3A693}
+/* Ficha de etiqueta: se abre al pulsar una bolsa */
+.ampliar{position:relative;cursor:zoom-in}
+.ampliar::after{content:"Ver la etiqueta";position:absolute;left:50%;bottom:14px;transform:translate(-50%,8px);opacity:0;
+  padding:7px 14px;border-radius:999px;background:rgba(20,12,10,.84);border:1px solid var(--line);
+  color:var(--cream);font:400 13px var(--body);white-space:nowrap;pointer-events:none;transition:opacity .3s, transform .3s}
+.ampliar:hover::after,.ampliar:focus-visible::after{opacity:1;transform:translate(-50%,0)}
+.ampliar:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.lb{position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(16px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px))}
+.lb-fondo{position:absolute;inset:0;background:rgba(10,6,5,.86);backdrop-filter:blur(4px)}
+.lb-caja{position:relative;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:0;
+  width:min(100%,980px);max-height:min(88vh,860px);overflow:auto;border:1px solid var(--line);border-radius:22px;
+  background:var(--panel);box-shadow:0 30px 80px rgba(0,0,0,.6);animation:lbEntra .32s ease both}
+@keyframes lbEntra{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}
+.lb-img{background:#0B0706;position:relative;overflow:hidden;min-height:260px}
+.lb-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;padding:16px}
+.lb-info{padding:clamp(24px,3.4vw,40px)}
+.lb-kind{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.lb-info h3{font-size:clamp(1.9rem,3.4vw,2.6rem);line-height:1.06;margin:8px 0 10px}
+.lb-sub{color:var(--muted);font-size:15px;margin-bottom:20px}
+.lb-datos{display:grid;gap:0;border-top:1px solid var(--line)}
+.lb-datos>div{display:flex;flex-wrap:wrap;gap:4px 16px;padding:11px 0;border-bottom:1px solid var(--line)}
+.lb-datos dt{flex:0 0 150px;font-size:13.5px;color:var(--muted)}
+.lb-datos dd{flex:1 1 180px;font-size:15.5px;color:var(--cream)}
+.lb-pie::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:26px;background:linear-gradient(to top, var(--panel), rgba(31,20,17,0));pointer-events:none}
+.lb-pie{position:sticky;bottom:0;display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:20px;padding:16px 0 10px;background:var(--panel)}
+.lb-precio{font-family:var(--display);font-size:1.6rem;color:var(--gold)}
+.lb-precio small{display:block;font:400 12.5px var(--body);color:var(--muted);letter-spacing:.04em}
+.lb-x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);
+  background:rgba(20,12,10,.8);color:var(--cream);font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.lb-x:hover{border-color:var(--gold);color:var(--gold)}
+@media (max-width:760px){
+  .lb-caja{grid-template-columns:1fr;max-height:92vh}
+  .lb-img{height:min(28vh,230px);min-height:0}
+  .lb-info{padding:22px 20px}
+  .lb-datos dt{flex:0 0 116px}
+  .lb-datos dd{flex:1 1 120px;font-size:15px}
+}
+@media (prefers-reduced-motion: reduce){ .lb-caja{animation:none} }
+@media (max-width:860px){
+  .nav ul{order:3;width:100%;justify-content:space-between;gap:0 8px}
+  .nav{background:rgba(20,12,10,.94)}
+  .hero .wrap{padding-block:190px 56px}
+  .ficha .wrap{grid-template-columns:minmax(0,1fr);gap:26px;padding-block:48px}
+  .ficha .shot{max-width:290px}
+  .facts div:nth-child(odd){border-left:0}
+  .sec{padding-block:72px}
+  .bar{grid-template-columns:96px minmax(0,1fr) 40px}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero .bg img{animation:none}
+  .wa::before{animation:none}
+}
+</style>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#inicio" aria-label="Legendario 1835, inicio"><img src="img/sello.webp" alt="Legendario 1835, café de Colombia" width="900" height="592"></a>
+    <ul>
+      <li><a href="#cafes">Nuestros cafés</a></li>
+      <li><a href="#origen">Origen</a></li>
+      <li><a href="#ano">Historia</a></li>
+      <li><a href="#clientes">Pedidos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a class="btn" href="https://wa.me/573102202592?text=Hola%2C%20quiero%20pedir%20caf%C3%A9">Pedir por WhatsApp</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="bg" id="heroBg"><img src="img/finca-aerea.webp" alt="Finca cafetera en las montañas del Tolima vista desde el aire" width="1800" height="1350"></div>
+  <div class="wrap">
+    <h1><span class="h1l"><span>Café colombiano,</span></span><span class="h1l"><span>elegido lote</span></span><span class="h1l"><span>por lote.</span></span></h1>
+    <p class="lede">Recorremos fincas, catamos cada lote y traemos solo el que vale la pena. Tostado en Ibagué y enviado a toda Colombia.</p>
+    <div class="cta">
+      <a class="btn" href="#cafes">Ver los cafés</a>
+      <a class="btn line" href="#ano">Por qué 1835</a>
+    </div>
+  </div>
+</section>
+
+<section class="facts" aria-label="Datos del Castillo Tradición 1835">
+  <div class="wrap">
+    <div><b data-count="85">85</b><span>puntos en taza, Castillo</span></div>
+    <div><b data-count="88">88</b><span>puntos en taza, Costa Rica</span></div>
+    <div><b data-count="1650" data-fmt="1">1.650</b><span>metros sobre el nivel del mar</span></div>
+    <div><b data-count="1835">1835</b><span>primera exportación de café colombiano</span></div>
+  </div>
+</section>
+
+<section class="sec" id="cafes">
+  <div class="wrap">
+    <div class="title rv">
+      <h2>Nuestros cafés</h2>
+      <div class="rule"></div>
+      <p>No vendemos todo el café que existe. Vendemos el que merece la pena, en grano o molido a tu gusto. El envío se cobra aparte.</p>
+    </div>
+    <div class="car rv d1">
+      <div class="track" id="track" tabindex="0" aria-label="Cafés disponibles">
+        <article class="item">
+          <div class="ph ampliar" role="button" tabindex="0" data-etq="castillo" data-pres="250 g" data-pz-ref="p250" aria-label="Ver la etiqueta de Castillo 250 g"><img src="img/castillo-250.webp" alt="Bolsa de Castillo Tradición 1835" width="1200" height="1320" loading="lazy"></div>
+          <div class="tx"><p class="kind">Línea Origen</p><h3>Castillo 250 g</h3><p class="desc">Media libra. Naranja, caña de azúcar y miel.</p>
+            <div class="row"><p class="pr"><span data-pz="p250">$17.000</span><small>más envío</small></p><a class="btn" href="https://wa.me/573102202592?text=Hola%2C%20quiero%20pedir%20Castillo%20Tradici%C3%B3n%201835%20de%20250%20g">Pedir</a></div></div>
+        </article>
+        <article class="item">
+          <div class="ph ampliar" role="button" tabindex="0" data-etq="castillo" data-pres="500 g" data-pz-ref="p500" aria-label="Ver la etiqueta de Castillo 500 g"><img src="img/castillo-500.webp" alt="Bolsa de Castillo Tradición 1835" width="1200" height="1320" loading="lazy"></div>
+          <div class="tx"><p class="kind">Línea Origen</p><h3>Castillo 500 g</h3><p class="desc">Una libra. El café de todos los días.</p>
+            <div class="row"><p class="pr"><span data-pz="p500">$30.000</span><small>más envío</small></p><a class="btn" href="https://wa.me/573102202592?text=Hola%2C%20quiero%20pedir%20Castillo%20Tradici%C3%B3n%201835%20de%20500%20g">Pedir</a></div></div>
+        </article>
+        <article class="item">
+          <div class="ph ampliar" role="button" tabindex="0" data-etq="castillo" data-pres="2,5 kg" data-pz-ref="p2500" aria-label="Ver la etiqueta del paquetón de 2,5 kg"><img src="img/castillo-2500.webp" alt="Bolsa de Castillo Tradición 1835" width="1200" height="1320" loading="lazy"></div>
+          <div class="tx"><p class="kind">Línea Origen</p><h3>Paquetón 2,5 kg</h3><p class="desc">Para tiendas de café y oficinas.</p>
+            <div class="row"><p class="pr"><span data-pz="p2500">$140.000</span><small>más envío</small></p><a class="btn" href="https://wa.me/573102202592?text=Hola%2C%20quiero%20pedir%20el%20paquet%C3%B3n%20de%20Castillo%20de%202%2C5%20kg">Pedir</a></div></div>
+        </article>
+        <article class="item">
+          <div class="ph ampliar" role="button" tabindex="0" data-etq="costarica" data-pres="Edición limitada" data-pz-ref="cr" aria-label="Ver la etiqueta del Costa Rica black honey"><img src="img/costa-rica.webp" alt="Bolsa de Costa Rica black honey" width="1200" height="1320" loading="lazy"></div>
+          <div class="tx"><p class="kind">Línea Cosecha, edición limitada</p><h3 id="mNom">Costa Rica black honey</h3><p class="desc" id="mDesc">Piña, mora y caramelo. Finca Mateguadua, Fresno.</p>
+            <div class="row"><p class="pr" style="font-size:1.3rem"><span data-pz="cr">Precio por WhatsApp</span></p><a class="btn" href="https://wa.me/573102202592?text=Hola%2C%20quiero%20saber%20precio%20y%20disponibilidad%20del%20Costa%20Rica%20black%20honey">Consultar</a></div></div>
+        </article>
+      </div>
+      <div class="arrows">
+        <button type="button" id="prev" aria-label="Cafés anteriores"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" id="next" aria-label="Cafés siguientes"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ficha">
+  <div class="wrap">
+    <div class="shot rv ampliar" id="tilt" role="button" tabindex="0" data-etq="castillo" data-pres="500 g" data-pz-ref="p500" aria-label="Ver la etiqueta de Castillo Tradición 1835"><img src="img/bolsa-castillo.webp" alt="Bolsa blanca de Castillo con el sello de Legendario 1835" width="1000" height="1333" loading="lazy"></div>
+    <div class="rv d1">
+      <p class="gold" style="font-size:14px;letter-spacing:.04em">Línea Origen, todo el año</p>
+      <h2>Castillo Tradición 1835</h2>
+      <p class="who">Cultivado por Juan Carlos Espitia en Dolores, Tolima.</p>
+      <p class="copy">Lavado, con 30 horas de fermentación y 10 días de secado. Fragancia de caramelo y aroma de panela. En taza: naranja, caña de azúcar y miel.</p>
+      <div class="bars rv" aria-label="Perfil de taza">
+        <div class="bar"><span>Puntaje</span><i style="--v:85%"></i><b>85</b></div>
+        <div class="bar"><span>Tostión</span><i style="--v:50%"></i><b>Media</b></div>
+        <div class="bar"><span>Cuerpo</span><i style="--v:50%"></i><b>Medio</b></div>
+      </div>
+      <ul class="chips"><li>Acidez cítrica</li><li>1.650 m s. n. m.</li><li>Tostado en Ibagué</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="origen">
+  <div class="bg" data-par="0.12"><img src="img/finca-hojas.webp" alt="" width="1400" height="1050" loading="lazy"></div>
+  <div class="wrap rv">
+    <h2>Las fincas tienen <span class="gold">nombre.</span></h2>
+    <p>Somos comerciantes, no cultivadores, y lo decimos sin rodeos. Nuestro trabajo es saber elegir. Por eso cada bolsa dice quién cultivó el café, dónde y a qué altura.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="people rv">
+      <div><b>Juan Carlos Espitia</b>Dolores, Tolima. Cultiva nuestro Castillo a 1.650 metros.</div>
+      <div><b>Oscar Granados</b>Finca Mateguadua, Fresno, Tolima. Cultiva el Costa Rica black honey.</div>
+    </div>
+  </div>
+</section>
+
+<section class="ano" id="ano">
+  <div class="wrap">
+    <div class="big" id="big" aria-hidden="true">1835</div>
+    <div class="txt">
+      <h2 class="rv">Un año. Un envío. Un legado.</h2>
+      <div class="rv d1">
+        <p>En 1835 salieron de la aduana de Cúcuta los primeros 2.500 sacos de café colombiano hacia el exterior. Tomamos ese año como nombre en homenaje a ese comienzo.</p>
+        <p>No reclamamos un linaje. Honramos un origen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="pedir">
+  <div class="wrap">
+    <div class="title rv"><h2>Cómo pedir</h2><div class="rule"></div></div>
+    <ol class="steps">
+      <li class="rv"><b>Elige café y tamaño</b><span>Castillo en 250 g, 500 g o paquetón de 2,5 kg, o el microlote del mes.</span></li>
+      <li class="rv d1"><b>Escríbenos por WhatsApp</b><span>Nos dices si lo quieres en grano o molido y confirmamos el costo del envío.</span></li>
+      <li class="rv d2"><b>Recíbelo en casa</b><span>Sale de Ibagué hacia cualquier ciudad de Colombia.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec cuenta" id="clientes">
+  <div class="wrap">
+    <div class="title rv">
+      <h2>Pide tu café</h2>
+      <div class="rule"></div>
+      <p>Escríbenos por WhatsApp y te confirmamos disponibilidad, precio con envío y forma de pago. Si nos dejas tu ciudad y el café que prefieres, lo dejamos listo para tu próximo pedido.</p>
+    </div>
+
+    <div class="panel rv d1">
+      <div class="state">
+        <h3>Escríbenos por WhatsApp</h3>
+        <p class="muted">Atendemos pedidos para hogar, cafetería y regalo corporativo. Respondemos el mismo día.</p>
+        <div class="acts" style="margin-top:22px">
+          <a class="btn" href="https://wa.me/573102202592?text=Hola%2C%20quiero%20pedir%20caf%C3%A9%20de%20Legendario%201835">Escribir por WhatsApp</a>
+          <a class="btn line" href="#cafes">Ver los cafés</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="fin" id="contacto">
+  <div class="wrap">
+    <h2 class="rv">Hablemos de <span class="gold">café.</span></h2>
+    <div class="grid">
+      <dl class="rv">
+        <div><dt>WhatsApp</dt><dd><span id="tel">+57 310 220 2592</span><button class="copy" type="button" data-copy="tel">Copiar</button></dd></div>
+        <div><dt>Correo</dt><dd><span id="mail">comercio@legendario1835.com</span><button class="copy" type="button" data-copy="mail">Copiar</button></dd></div>
+        <div><dt>Ciudad</dt><dd>Ibagué, Tolima. Envíos a toda Colombia.</dd></div>
+      </dl>
+      <div class="rv d1">
+        <p style="color:var(--muted);max-width:40ch">Pedidos para el hogar, cotizaciones para tiendas de café y preguntas sobre preparación.</p>
+        <a class="btn" style="margin-top:20px" href="https://wa.me/573102202592?text=Hola%2C%20quiero%20pedir%20caf%C3%A9">Escribir por WhatsApp</a>
+        <ul class="social">
+          <li><a href="https://www.instagram.com/legendario_1835">Instagram</a></li>
+          <li><a href="https://www.facebook.com/630938433445110">Facebook</a></li>
+          <li><a href="https://www.tiktok.com/@legendario_1835">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot">
+      <img src="img/sello.webp" alt="" width="900" height="592" loading="lazy">
+      <span>Legendario 1835. Café colombiano de especialidad.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Ficha de etiqueta ampliada -->
+<div class="lb" id="lb" hidden>
+  <div class="lb-fondo" id="lbFondo"></div>
+  <div class="lb-caja" role="dialog" aria-modal="true" aria-labelledby="lbTit">
+    <button class="lb-x" id="lbX" type="button" aria-label="Cerrar la ficha">&times;</button>
+    <div class="lb-img"><img id="lbImg" src="" alt="" width="1200" height="1320"></div>
+    <div class="lb-info">
+      <p class="lb-kind" id="lbKind"></p>
+      <h3 id="lbTit"></h3>
+      <p class="lb-sub" id="lbSub"></p>
+      <dl class="lb-datos" id="lbDatos"></dl>
+      <div class="lb-pie">
+        <p class="lb-precio"><span id="lbPrecio"></span><small id="lbPrecioPie"></small></p>
+        <a class="btn" id="lbWa" href="https://wa.me/573102202592">Pedir por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Temporadas: capa decorativa. Los estilos viven en temporadas.css -->
+<div class="temp-capa" id="tempCapa" aria-hidden="true">
+  <div class="temp-nieve"><i></i><i></i><i></i></div>
+</div>
+
+<!-- Temporadas: selector de administración. Oculto salvo para el administrador
+     o abriendo la página con #temporadas -->
+<div class="temp-sel" id="tempSel" hidden>
+  <button class="temp-sel-btn" id="tempBtn" type="button" aria-expanded="false" aria-controls="tempMenu">
+    <span class="temp-sel-punto" aria-hidden="true"></span>Temporada: <b id="tempNom">Ninguna</b>
+  </button>
+  <div class="temp-sel-menu" id="tempMenu" hidden>
+    <h4>Decoración del sitio</h4>
+    <ul>
+      <li><button type="button" data-temp="" aria-pressed="true">Ninguna</button></li>
+      <li><button type="button" data-temp="navidad" aria-pressed="false">Navidad</button></li>
+      <li><button type="button" data-temp="halloween" aria-pressed="false">Halloween <span>borrador</span></button></li>
+      <li><button type="button" data-temp="sanvalentin" aria-pressed="false">San Valentín <span>borrador</span></button></li>
+      <li><button type="button" data-temp="aniversario" aria-pressed="false">Aniversario <span>borrador</span></button></li>
+    </ul>
+    <div class="temp-sel-pie">
+      <p class="temp-sel-nota" id="tempNota" role="status">Estás viendo una prueba solo en este dispositivo.</p>
+      <p class="temp-sel-nota"><a href="#" id="tempOcultar">Ocultar este selector</a></p>
+    </div>
+  </div>
+</div>
+
+<a class="wa" href="https://wa.me/573102202592?text=Hola%2C%20quiero%20pedir%20caf%C3%A9" aria-label="Escribir por WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 8.5c0 3 2.5 6 5.5 6.5l1.5-1.5-2-1-1 .8c-1-.5-1.8-1.300-2.300-2.300l.8-1-1-2z"/></svg>
+</a>
+
+<script>
+(function(){
+  function safe(fn){ try{ fn(); }catch(e){} }
+  document.documentElement.classList.add('js');
+
+  safe(function reveal(){
+    var els = [].slice.call(document.querySelectorAll('.rv, .bar'));
+    var show = function(el){ el.classList.add('in'); };
+    if (!('IntersectionObserver' in window)){ els.forEach(show); return; }
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting){ show(e.target); io.unobserve(e.target); } });
+    }, {threshold:0.05, rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(el){ io.observe(el); });
+    setTimeout(function(){ els.forEach(function(el){ var r = el.getBoundingClientRect(); if (r.top < innerHeight) show(el); }); }, 1200);
+  });
+
+  safe(function counters(){
+    var nums = document.querySelectorAll('[data-count]');
+    var fmt = function(n, dot){ return dot ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.') : String(n); };
+    var run = function(el){
+      var end = +el.dataset.count, dot = !!el.dataset.fmt, t0 = null, from = Math.round(end * 0.6);
+      function step(t){ if (!t0) t0 = t; var p = Math.min((t - t0) / 1400, 1), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = fmt(Math.round(from + (end - from) * e), dot); if (p < 1) requestAnimationFrame(step); }
+      requestAnimationFrame(step);
+    };
+    if (!('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ run(e.target); io.unobserve(e.target); } }); }, {threshold:0.4});
+    nums.forEach(function(n){ io.observe(n); });
+  });
+
+  safe(function carousel(){
+    var tr = document.getElementById('track');
+    var move = function(d){ var c = tr.querySelector('.item'); tr.scrollBy({left: d * (c.offsetWidth + 22), behavior:'smooth'}); };
+    document.getElementById('prev').addEventListener('click', function(){ move(-1); });
+    document.getElementById('next').addEventListener('click', function(){ move(1); });
+  });
+
+  safe(function scrollFx(){
+    var nav = document.getElementById('nav'), big = document.getElementById('big'), hero = document.getElementById('heroBg');
+    var pars = [].slice.call(document.querySelectorAll('[data-par]')), ticking = false;
+    function frame(){
+      ticking = false;
+      var y = window.scrollY, vh = window.innerHeight;
+      nav.classList.toggle('solid', y > 40);
+      if (hero && y < 1000) hero.style.transform = 'translateY(' + (y * 0.18) + 'px)';
+      pars.forEach(function(el){ var r = el.parentNode.getBoundingClientRect(); if (r.bottom > 0 && r.top < vh) el.style.transform = 'translateY(' + ((r.top - vh / 2) * -(+el.dataset.par)) + 'px)'; });
+      if (big){ var b = big.getBoundingClientRect(); if (b.bottom > 0 && b.top < vh){ var p = (vh - b.top) / (vh + b.height); big.style.transform = 'translateX(' + ((0.5 - p) * 20) + '%)'; } }
+    }
+    window.addEventListener('scroll', function(){ if (!ticking){ ticking = true; requestAnimationFrame(frame); } }, {passive:true});
+    frame();
+  });
+
+  safe(function tilt(){
+    var box = document.getElementById('tilt'); if (!box) return;
+    var img = box.querySelector('img');
+    box.addEventListener('pointermove', function(e){
+      var r = box.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      img.style.transform = 'perspective(800px) rotateY(' + (x * 10) + 'deg) rotateX(' + (-y * 8) + 'deg) scale(1.05)';
+    });
+    box.addEventListener('pointerleave', function(){ img.style.transform = ''; });
+  });
+
+  safe(function copy(){
+    document.querySelectorAll('.copy').forEach(function(b){
+      b.addEventListener('click', function(){
+        var el = document.getElementById(b.dataset.copy), t = el.textContent;
+        var done = function(){ b.textContent = 'Copiado'; setTimeout(function(){ b.textContent = 'Copiar'; }, 1600); };
+        var fallback = function(){ var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done, fallback); else fallback();
+      });
+    });
+  });
+
+  /* Ficha de etiqueta: al pulsar una bolsa se abre lo que dice la etiqueta, en grande */
+  safe(function etiquetas(){
+    var ETQ = {
+      castillo: {
+        kind: 'Línea Origen',
+        titulo: 'Castillo Tradición 1835',
+        lema: 'Lavado · 30 horas de fermentación · 10 días de secado',
+        datos: [
+          ['Fragancia', 'Caramelo'],
+          ['Aroma', 'Panela'],
+          ['Notas en taza', 'Naranja, caña de azúcar y miel'],
+          ['Acidez', 'Cítrica'],
+          ['Cuerpo', 'Medio'],
+          ['Caficultor', 'Juan Carlos Espitia'],
+          ['Origen', 'Dolores, Tolima, Colombia'],
+          ['Altura', '1.650 m s. n. m.'],
+          ['Tostión', 'Media'],
+          ['Puntaje en taza', '85'],
+          ['Tostado en origen', 'Ibagué, Colombia']
+        ]
+      },
+      costarica: {
+        kind: 'Línea Cosecha, edición limitada',
+        titulo: 'Costa Rica black honey',
+        lema: 'Black honey · 122 horas de fermentación en cereza · 122 horas en mucílago',
+        datos: [
+          ['Fragancia', 'Piña y mora'],
+          ['Aroma', 'Piña y mora'],
+          ['Notas en taza', 'Piña, mora y caramelo'],
+          ['Acidez', 'Jugosa y brillante'],
+          ['Caficultor', 'Oscar Granados'],
+          ['Finca', 'Mateguadua, Fresno, Tolima, Colombia'],
+          ['Altura', '1.650 m s. n. m.'],
+          ['Tostión', 'Media'],
+          ['Puntaje en taza', '88'],
+          ['Tostado en origen', 'Ibagué, Colombia']
+        ]
+      }
+    };
+
+    var lb = document.getElementById('lb'), caja = lb.querySelector('.lb-caja');
+    var img = document.getElementById('lbImg'), kind = document.getElementById('lbKind');
+    var tit = document.getElementById('lbTit'), sub = document.getElementById('lbSub');
+    var datos = document.getElementById('lbDatos'), precio = document.getElementById('lbPrecio');
+    var pie = document.getElementById('lbPrecioPie'), wa = document.getElementById('lbWa');
+    var cerrar = document.getElementById('lbX'), fondo = document.getElementById('lbFondo');
+    var volver = null;
+
+    function abre(el){
+      var clave = el.getAttribute('data-etq'), d = ETQ[clave];
+      if (!d) return;
+      var pres = el.getAttribute('data-pres') || '';
+      var foto = el.querySelector('img');
+      var nom = d.titulo;
+      if (clave === 'costarica'){
+        var vivo = document.getElementById('mNom');
+        if (vivo && vivo.textContent.trim()) nom = vivo.textContent.trim();
+      }
+
+      img.src = foto ? foto.getAttribute('src') : '';
+      img.alt = foto ? (foto.getAttribute('alt') || '') : '';
+      kind.textContent = d.kind;
+      tit.textContent = nom;
+      sub.textContent = pres ? pres + ' · ' + d.lema : d.lema;
+
+      datos.textContent = '';
+      d.datos.forEach(function(par){
+        var fila = document.createElement('div');
+        var dt = document.createElement('dt'); dt.textContent = par[0];
+        var dd = document.createElement('dd'); dd.textContent = par[1];
+        fila.appendChild(dt); fila.appendChild(dd); datos.appendChild(fila);
+      });
+
+      var ref = el.getAttribute('data-pz-ref');
+      var pz = ref ? document.querySelector('[data-pz="' + ref + '"]') : null;
+      var txt = pz ? pz.textContent.trim() : '';
+      precio.textContent = txt;
+      pie.textContent = txt.charAt(0) === '$' ? 'más envío' : '';
+
+      var peso = /\d\s*(g|kg)$/i.test(pres);
+      wa.href = 'https://wa.me/573102202592?text=' +
+        encodeURIComponent('Hola, quiero pedir ' + nom + (peso ? ' de ' + pres : '') + '.');
+
+      volver = el;
+      lb.hidden = false;
+      document.body.style.overflow = 'hidden';
+      caja.scrollTop = 0;
+      cerrar.focus();
+    }
+
+    function cierra(){
+      if (lb.hidden) return;
+      lb.hidden = true;
+      document.body.style.overflow = '';
+      if (volver && volver.focus) volver.focus();
+      volver = null;
+    }
+
+    [].forEach.call(document.querySelectorAll('[data-etq]'), function(el){
+      el.addEventListener('click', function(){ abre(el); });
+      el.addEventListener('keydown', function(e){
+        if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar'){ e.preventDefault(); abre(el); }
+      });
+    });
+
+    cerrar.addEventListener('click', cierra);
+    fondo.addEventListener('click', cierra);
+    document.addEventListener('keydown', function(e){
+      if (lb.hidden) return;
+      if (e.key === 'Escape'){ cierra(); return; }
+      if (e.key === 'Tab'){            // el foco no se escapa de la ficha
+        var f = [cerrar, wa];
+        var i = f.indexOf(document.activeElement);
+        e.preventDefault();
+        f[(i + (e.shiftKey ? f.length - 1 : 1)) % f.length].focus();
+      }
+    });
+  });
+
+  /* Temporadas: pone y quita la clase del <body>. Los estilos están en temporadas.css.
+     Para dejar una temporada activa para todos los visitantes, escribe la clase en la
+     etiqueta <body> de arriba, por ejemplo: <body class="temp-navidad">            */
+  safe(function temporadas(){
+    var TEMPS = ['navidad', 'halloween', 'sanvalentin', 'aniversario'];
+    var NOMBRES = {'': 'Ninguna', navidad: 'Navidad', halloween: 'Halloween', sanvalentin: 'San Valentín', aniversario: 'Aniversario'};
+    var sel = document.getElementById('tempSel'), btn = document.getElementById('tempBtn');
+    var menu = document.getElementById('tempMenu'), nom = document.getElementById('tempNom');
+    var nota = document.getElementById('tempNota'), ocultar = document.getElementById('tempOcultar');
+    var opciones = menu.querySelectorAll('[data-temp]');
+    var inicial = '';
+    for (var k = 0; k < TEMPS.length; k++) if (document.body.classList.contains('temp-' + TEMPS[k])) inicial = TEMPS[k];
+    var vista = inicial;
+
+    function pon(c, v){ try{ if (v === null) localStorage.removeItem(c); else localStorage.setItem(c, v); }catch(e){} }
+    function lee(c){ try{ return localStorage.getItem(c); }catch(e){ return null; } }
+    function pinta(t){
+      for (var i = 0; i < TEMPS.length; i++) document.body.classList.remove('temp-' + TEMPS[i]);
+      if (t) document.body.classList.add('temp-' + t);
+    }
+    function marca(){
+      nom.textContent = NOMBRES[vista] || 'Ninguna';
+      [].forEach.call(opciones, function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-temp') === vista)); });
+      nota.textContent = vista === inicial
+        ? 'Es la temporada publicada en la página.'
+        : 'Prueba visible solo en este dispositivo.';
+    }
+    function abre(v){ menu.hidden = !v; btn.setAttribute('aria-expanded', String(v)); }
+
+    var local = lee('l1835.temp');
+    if (local !== null){ vista = local; pinta(local); }
+    if (location.hash === '#temporadas') pon('l1835.tempadmin', '1');
+    if (lee('l1835.tempadmin') === '1') sel.hidden = false;
+    marca();
+
+    btn.addEventListener('click', function(){ abre(menu.hidden); });
+    document.addEventListener('click', function(e){ if (!sel.contains(e.target)) abre(false); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') abre(false); });
+    [].forEach.call(opciones, function(b){
+      b.addEventListener('click', function(){
+        vista = b.getAttribute('data-temp'); pinta(vista); pon('l1835.temp', vista); marca();
+      });
+    });
+    ocultar.addEventListener('click', function(e){
+      e.preventDefault(); pon('l1835.tempadmin', null); pon('l1835.temp', null);
+      vista = inicial; pinta(vista); abre(false); sel.hidden = true;
+    });
+  });
+})();
+</script>
+
+</body></html>
+</body>
+</html>
