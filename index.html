@@ -1,39 +1,8 @@
-<!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Legendario 1835 — Café colombiano de especialidad</title>
-<meta name="description" content="Café colombiano de especialidad, elegido lote por lote y tostado en origen en Ibagué, Tolima. Castillo Tradición 1835 y microlotes de cosecha.">
-<meta name="theme-color" content="#140C0A">
-<link rel="canonical" href="https://www.legendario1835.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Legendario 1835">
-<meta property="og:title" content="Legendario 1835 — Café colombiano de especialidad">
-<meta property="og:description" content="Elegido lote por lote y tostado en origen en Ibagué, Tolima.">
-<meta property="og:image" content="https://www.legendario1835.com/img/portada-social.jpg">
-<meta property="og:url" content="https://www.legendario1835.com/">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="img/icono-32.png" sizes="32x32">
-<link rel="apple-touch-icon" href="img/icono-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Legendario 1835</title>
+<meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300..600&display=swap">
 <link rel="stylesheet" href="temporadas.css">
-<style>
-/* base que antes ponía el visor de artefactos */
-:root{color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-*{box-sizing:border-box}
-body{margin:0}
-img{max-width:100%}
-[hidden]{display:none!important}
-</style>
-</head>
-<!-- Temporada activa para todos los visitantes: añade la clase aquí.
-     Opciones: temp-navidad, temp-halloween, temp-sanvalentin, temp-aniversario
-     Ejemplo:  <body class="temp-navidad">                                      -->
-<body>
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <style>
 /* Layout: fondo casi negro con un solo acento dorado; portada de foto a sangre con menú superpuesto,
    carrusel de cafés, bandas de foto con paralaje y revelado suave al bajar. */
@@ -305,7 +274,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
       <li><a href="#cafes">Nuestros cafés</a></li>
       <li><a href="#origen">Origen</a></li>
       <li><a href="#ano">Historia</a></li>
-      <li><a href="#clientes">Pedidos</a></li>
+      <li><a href="#clientes">Clientes</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
     <a class="btn" href="https://wa.me/573102202592?text=Hola%2C%20quiero%20pedir%20caf%C3%A9">Pedir por WhatsApp</a>
@@ -434,18 +403,126 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 <section class="sec cuenta" id="clientes">
   <div class="wrap">
     <div class="title rv">
-      <h2>Pide tu café</h2>
+      <h2>Área de clientes</h2>
       <div class="rule"></div>
-      <p>Escríbenos por WhatsApp y te confirmamos disponibilidad, precio con envío y forma de pago. Si nos dejas tu ciudad y el café que prefieres, lo dejamos listo para tu próximo pedido.</p>
+      <p>Déjanos tus datos una vez y no tendrás que repetirlos en cada pedido. Guardamos tu nombre, tu ciudad y el café que prefieres.</p>
     </div>
 
-    <div class="panel rv d1">
-      <div class="state">
-        <h3>Escríbenos por WhatsApp</h3>
-        <p class="muted">Atendemos pedidos para hogar, cafetería y regalo corporativo. Respondemos el mismo día.</p>
+    <div class="panel rv d1" id="panel">
+      <div class="state" id="accWait">
+        <h3>Área de clientes</h3>
+        <p class="muted">Un momento, estamos abriendo tu ficha.</p>
+      </div>
+
+      <div class="state" id="accOff" hidden>
+        <h3>Pide por WhatsApp</h3>
+        <p class="muted">El registro guarda datos solo para quien abre la página con una cuenta autorizada. Si llegaste como visitante, escríbenos y te atendemos igual de rápido.</p>
         <div class="acts" style="margin-top:22px">
-          <a class="btn" href="https://wa.me/573102202592?text=Hola%2C%20quiero%20pedir%20caf%C3%A9%20de%20Legendario%201835">Escribir por WhatsApp</a>
-          <a class="btn line" href="#cafes">Ver los cafés</a>
+          <a class="btn" href="https://wa.me/573102202592?text=Hola%2C%20quiero%20pedir%20caf%C3%A9">Escribir por WhatsApp</a>
+        </div>
+      </div>
+
+      <form class="state" id="accForm" hidden novalidate>
+        <h3>Registro de cliente</h3>
+        <p class="muted">Todos los campos con asterisco son obligatorios.</p>
+        <div class="f">
+          <div class="two">
+            <label for="cNom">Nombre y apellido *<input id="cNom" name="nombre" type="text" autocomplete="name" maxlength="80" required></label>
+            <label for="cTel">WhatsApp *<input id="cTel" name="tel" type="tel" autocomplete="tel" maxlength="30" placeholder="+57 300 000 0000" required></label>
+          </div>
+          <div class="two">
+            <label for="cCiu">Ciudad *<input id="cCiu" name="ciudad" type="text" autocomplete="address-level2" maxlength="60" required></label>
+            <label for="cPref">Café que prefieres
+              <select id="cPref" name="pref">
+                <option value="Sin preferencia">Sin preferencia</option>
+                <option value="Castillo 250 g">Castillo, 250 g</option>
+                <option value="Castillo 500 g">Castillo, 500 g</option>
+                <option value="Paquetón 2,5 kg">Paquetón, 2,5 kg</option>
+                <option value="Microlote del mes">Microlote del mes</option>
+              </select>
+            </label>
+          </div>
+          <div class="two">
+            <label for="cMol">Grano o molido
+              <select id="cMol" name="molido">
+                <option value="En grano">En grano</option>
+                <option value="Molido">Molido</option>
+              </select>
+            </label>
+            <label for="cTipo">Tipo de cliente
+              <select id="cTipo" name="tipo">
+                <option value="Hogar">Hogar</option>
+                <option value="Tienda de café">Tienda de café</option>
+                <option value="Oficina">Oficina</option>
+                <option value="Distribuidor">Distribuidor</option>
+              </select>
+            </label>
+          </div>
+          <label for="cNot">Notas para tus pedidos<textarea id="cNot" name="notas" maxlength="400" placeholder="Dirección, horarios de entrega, lo que quieras que recordemos."></textarea></label>
+          <label class="check" for="cOk"><input id="cOk" name="ok" type="checkbox" required><span>Autorizo a Legendario 1835 a guardar estos datos para atender mis pedidos. Puedo pedir que los borren cuando quiera.</span></label>
+          <p class="msg" id="cMsg" role="status"></p>
+          <div class="acts"><button class="btn" type="submit" id="cSave">Crear mi registro</button></div>
+        </div>
+      </form>
+
+      <div class="state" id="accMine" hidden>
+        <h3>Tu registro</h3>
+        <p class="muted">Estos son los datos que tenemos tuyos.</p>
+        <div class="cli">
+          <div><b>Nombre</b><span id="vNom"></span></div>
+          <div><b>WhatsApp</b><span id="vTel"></span></div>
+          <div><b>Ciudad</b><span id="vCiu"></span></div>
+          <div><b>Prefiere</b><span id="vPref"></span></div>
+          <div><b>Tipo</b><span id="vTipo"></span></div>
+          <div><b>Notas</b><span id="vNot"></span></div>
+        </div>
+        <div class="acts">
+          <a class="btn" id="vWa" href="https://wa.me/573102202592">Pedir mi café</a>
+          <button class="btn line" type="button" id="vEdit">Editar mis datos</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="admin" id="admin" hidden>
+      <h3>Administración</h3>
+      <p class="muted">Solo tú ves este panel. Los cambios se guardan al instante para todos.</p>
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" id="tabCli" aria-selected="true" aria-controls="pnCli">Clientes</button>
+        <button type="button" role="tab" id="tabPre" aria-selected="false" aria-controls="pnPre">Precios</button>
+        <button type="button" role="tab" id="tabMic" aria-selected="false" aria-controls="pnMic">Microlote del mes</button>
+      </div>
+
+      <div id="pnCli" role="tabpanel" aria-labelledby="tabCli">
+        <p class="msg" id="aCliMsg" role="status">Cargando registros.</p>
+        <div class="tbl">
+          <table>
+            <thead><tr><th>Nombre</th><th>WhatsApp</th><th>Ciudad</th><th>Prefiere</th><th>Tipo</th><th>Fecha</th><th></th></tr></thead>
+            <tbody id="aCliBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="pnPre" role="tabpanel" aria-labelledby="tabPre" hidden>
+        <div class="f">
+          <div class="two">
+            <label for="aP250">Castillo 250 g<input id="aP250" type="text" maxlength="24"></label>
+            <label for="aP500">Castillo 500 g<input id="aP500" type="text" maxlength="24"></label>
+          </div>
+          <div class="two">
+            <label for="aP2500">Paquetón 2,5 kg<input id="aP2500" type="text" maxlength="24"></label>
+            <label for="aPcr">Microlote del mes<input id="aPcr" type="text" maxlength="24"></label>
+          </div>
+          <p class="msg" id="aPreMsg" role="status"></p>
+          <div class="acts"><button class="btn" type="button" id="aPreSave">Guardar precios</button></div>
+        </div>
+      </div>
+
+      <div id="pnMic" role="tabpanel" aria-labelledby="tabMic" hidden>
+        <div class="f">
+          <label for="aMNom">Nombre del microlote<input id="aMNom" type="text" maxlength="60"></label>
+          <label for="aMDesc">Descripción corta<input id="aMDesc" type="text" maxlength="120"></label>
+          <p class="msg" id="aMicMsg" role="status"></p>
+          <div class="acts"><button class="btn" type="button" id="aMicSave">Guardar microlote</button></div>
         </div>
       </div>
     </div>
@@ -519,6 +596,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
       <li><button type="button" data-temp="aniversario" aria-pressed="false">Aniversario <span>borrador</span></button></li>
     </ul>
     <div class="temp-sel-pie">
+      <button type="button" id="tempPub" disabled>Publicar para todos</button>
       <p class="temp-sel-nota" id="tempNota" role="status">Estás viendo una prueba solo en este dispositivo.</p>
       <p class="temp-sel-nota"><a href="#" id="tempOcultar">Ocultar este selector</a></p>
     </div>
@@ -600,6 +678,149 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
         if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done, fallback); else fallback();
       });
     });
+  });
+
+  safe(function cuenta(){
+    var $ = function(id){ return document.getElementById(id); };
+    var wait = $('accWait'), off = $('accOff'), form = $('accForm'), mine = $('accMine'), admin = $('admin');
+    var PRE = {p250:'$17.000', p500:'$30.000', p2500:'$140.000', cr:'Precio por WhatsApp'};
+    var MIC = {nombre:'Costa Rica black honey', desc:'Piña, mora y caramelo. Finca Mateguadua, Fresno.'};
+    var WA = 'https://wa.me/573102202592?text=';
+    var db = null, uid = null, mio = null, guardando = false;
+
+    function show(n){ [wait, off, form, mine].forEach(function(x){ x.hidden = x !== n; }); }
+    function msg(id, t, cls){ var e = $(id); if (e){ e.textContent = t; e.className = 'msg' + (cls ? ' ' + cls : ''); } }
+    function pintaPre(p){ Object.keys(PRE).forEach(function(k){
+      var v = typeof p[k] === 'string' && p[k] ? p[k] : PRE[k];
+      [].forEach.call(document.querySelectorAll('[data-pz="' + k + '"]'), function(e){ e.textContent = v; });
+    }); }
+    function pintaMic(m){
+      $('mNom').textContent = m && m.nombre ? m.nombre : MIC.nombre;
+      $('mDesc').textContent = m && m.desc ? m.desc : MIC.desc;
+    }
+    function limpia(v, max){ return String(v == null ? '' : v).trim().slice(0, max || 200); }
+    function fecha(s){ var d = new Date(s); return isNaN(d) ? '' : d.toLocaleDateString('es-CO', {year:'numeric', month:'short', day:'numeric'}); }
+
+    if (!window.claude || typeof window.claude.use !== 'function'){ show(off); return; }
+    var espera = setTimeout(function(){ if (!wait.hidden) show(off); }, 10000);
+
+    Promise.all([window.claude.use('db'), window.claude.use('user')]).then(function(r){
+      var user = r[1]; db = r[0];
+      if (!db){ clearTimeout(espera); show(off); return; }
+
+      db.doc('catalogo/precios').onSnapshot(function(s){ pintaPre(s.exists ? s.data() : {}); }, function(){});
+      db.doc('catalogo/microlote').onSnapshot(function(s){ pintaMic(s.exists ? s.data() : null); }, function(){});
+
+      return Promise.all([user ? user.id() : null, user ? user.canEdit() : false]).then(function(q){
+        uid = q[0];
+        if (q[1]) montaAdmin();
+        if (!uid){ clearTimeout(espera); show(off); return; }
+
+        db.doc('clientes/' + uid).onSnapshot(function(s){
+          clearTimeout(espera);
+          mio = s.exists ? s.data() : null;
+          if (!mio){ show(form); return; }
+          $('vNom').textContent = mio.nombre || '';
+          $('vTel').textContent = mio.tel || '';
+          $('vCiu').textContent = mio.ciudad || '';
+          $('vPref').textContent = (mio.pref || '') + (mio.molido ? ', ' + mio.molido : '');
+          $('vTipo').textContent = mio.tipo || '';
+          $('vNot').textContent = mio.notas || 'Sin notas.';
+          $('vWa').href = WA + encodeURIComponent('Hola, soy ' + (mio.nombre || '') + ' de ' + (mio.ciudad || '') + '. Quiero pedir ' + (mio.pref || 'café') + (mio.molido ? ' ' + mio.molido.toLowerCase() : '') + '.');
+          show(mine);
+        }, function(){ clearTimeout(espera); show(off); });
+      });
+    }).catch(function(){ clearTimeout(espera); show(off); });
+
+    $('vEdit').addEventListener('click', function(){
+      if (!mio) return;
+      $('cNom').value = mio.nombre || ''; $('cTel').value = mio.tel || ''; $('cCiu').value = mio.ciudad || '';
+      $('cPref').value = mio.pref || 'Sin preferencia'; $('cMol').value = mio.molido || 'En grano';
+      $('cTipo').value = mio.tipo || 'Hogar'; $('cNot').value = mio.notas || ''; $('cOk').checked = true;
+      $('cSave').textContent = 'Guardar cambios';
+      msg('cMsg', '');
+      show(form);
+    });
+
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      if (guardando || !db || !uid) return;
+      var nombre = limpia($('cNom').value, 80), tel = limpia($('cTel').value, 30), ciudad = limpia($('cCiu').value, 60);
+      if (!nombre || !tel || !ciudad){ msg('cMsg', 'Completa nombre, WhatsApp y ciudad.', 'bad'); return; }
+      if (!$('cOk').checked){ msg('cMsg', 'Necesitamos tu autorización para guardar los datos.', 'bad'); return; }
+      guardando = true; $('cSave').disabled = true; msg('cMsg', 'Guardando.');
+      db.doc('clientes/' + uid).set({
+        nombre: nombre, tel: tel, ciudad: ciudad,
+        pref: limpia($('cPref').value, 40), molido: limpia($('cMol').value, 20),
+        tipo: limpia($('cTipo').value, 30), notas: limpia($('cNot').value, 400),
+        fecha: (mio && mio.fecha) || new Date().toISOString()
+      }).then(function(){ msg('cMsg', 'Listo, guardamos tus datos.', 'ok'); }, function(){
+        msg('cMsg', 'No pudimos guardar. Escríbenos por WhatsApp y lo hacemos nosotros.', 'bad');
+      }).then(function(){ guardando = false; $('cSave').disabled = false; });
+    });
+
+    function montaAdmin(){
+      admin.hidden = false;
+      var tabs = [['tabCli','pnCli'], ['tabPre','pnPre'], ['tabMic','pnMic']];
+      tabs.forEach(function(p){
+        $(p[0]).addEventListener('click', function(){
+          tabs.forEach(function(q){ $(q[0]).setAttribute('aria-selected', String(q[0] === p[0])); $(q[1]).hidden = q[0] !== p[0]; });
+        });
+      });
+
+      db.doc('catalogo/precios').onSnapshot(function(s){
+        var d = s.exists ? s.data() : {};
+        $('aP250').value = d.p250 || PRE.p250; $('aP500').value = d.p500 || PRE.p500;
+        $('aP2500').value = d.p2500 || PRE.p2500; $('aPcr').value = d.cr || PRE.cr;
+      }, function(){});
+      db.doc('catalogo/microlote').onSnapshot(function(s){
+        var d = s.exists ? s.data() : {};
+        $('aMNom').value = d.nombre || MIC.nombre; $('aMDesc').value = d.desc || MIC.desc;
+      }, function(){});
+
+      var gp = false;
+      $('aPreSave').addEventListener('click', function(){
+        if (gp) return; gp = true; $('aPreSave').disabled = true; msg('aPreMsg', 'Guardando.');
+        db.doc('catalogo/precios').set({
+          p250: limpia($('aP250').value, 24), p500: limpia($('aP500').value, 24),
+          p2500: limpia($('aP2500').value, 24), cr: limpia($('aPcr').value, 24)
+        }).then(function(){ msg('aPreMsg', 'Precios actualizados en la página.', 'ok'); },
+          function(){ msg('aPreMsg', 'No se pudo guardar.', 'bad'); })
+         .then(function(){ gp = false; $('aPreSave').disabled = false; });
+      });
+
+      var gm = false;
+      $('aMicSave').addEventListener('click', function(){
+        if (gm) return; gm = true; $('aMicSave').disabled = true; msg('aMicMsg', 'Guardando.');
+        db.doc('catalogo/microlote').set({ nombre: limpia($('aMNom').value, 60), desc: limpia($('aMDesc').value, 120) })
+          .then(function(){ msg('aMicMsg', 'Microlote actualizado en la página.', 'ok'); },
+                function(){ msg('aMicMsg', 'No se pudo guardar.', 'bad'); })
+          .then(function(){ gm = false; $('aMicSave').disabled = false; });
+      });
+
+      var cuerpo = $('aCliBody');
+      db.collection('clientes').limit(200).onSnapshot(function(s){
+        cuerpo.textContent = '';
+        if (s.empty){ msg('aCliMsg', 'Todavía no hay registros.'); return; }
+        msg('aCliMsg', s.size === 1 ? '1 cliente registrado.' : s.size + ' clientes registrados.');
+        s.docs.slice().sort(function(a, b){ return String((b.data()||{}).fecha||'').localeCompare(String((a.data()||{}).fecha||'')); })
+         .forEach(function(doc){
+          var d = doc.data() || {}, tr = document.createElement('tr');
+          [d.nombre, d.tel, d.ciudad, (d.pref || '') + (d.molido ? ', ' + d.molido : ''), d.tipo, fecha(d.fecha)].forEach(function(v){
+            var td = document.createElement('td'); td.textContent = v || ''; tr.appendChild(td);
+          });
+          var td = document.createElement('td'), b = document.createElement('button');
+          b.type = 'button'; b.textContent = 'Borrar';
+          b.addEventListener('click', function(){
+            if (b.dataset.sure !== '1'){ b.dataset.sure = '1'; b.textContent = '¿Seguro?';
+              setTimeout(function(){ if (b.dataset.sure === '1'){ b.dataset.sure = ''; b.textContent = 'Borrar'; } }, 4000); return; }
+            b.disabled = true;
+            db.doc('clientes/' + doc.id).delete().then(null, function(){ b.disabled = false; b.textContent = 'No se pudo'; });
+          });
+          td.appendChild(b); tr.appendChild(td); cuerpo.appendChild(tr);
+        });
+      }, function(){ msg('aCliMsg', 'No pudimos cargar los registros.', 'bad'); });
+    }
   });
 
   /* Ficha de etiqueta: al pulsar una bolsa se abre lo que dice la etiqueta, en grande */
@@ -721,22 +942,20 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
     });
   });
 
-  /* Temporadas: pone y quita la clase del <body>. Los estilos están en temporadas.css.
-     Para dejar una temporada activa para todos los visitantes, escribe la clase en la
-     etiqueta <body> de arriba, por ejemplo: <body class="temp-navidad">            */
+  /* Temporadas: pone y quita la clase del <body>. Los estilos están en temporadas.css */
   safe(function temporadas(){
     var TEMPS = ['navidad', 'halloween', 'sanvalentin', 'aniversario'];
     var NOMBRES = {'': 'Ninguna', navidad: 'Navidad', halloween: 'Halloween', sanvalentin: 'San Valentín', aniversario: 'Aniversario'};
     var sel = document.getElementById('tempSel'), btn = document.getElementById('tempBtn');
     var menu = document.getElementById('tempMenu'), nom = document.getElementById('tempNom');
-    var nota = document.getElementById('tempNota'), ocultar = document.getElementById('tempOcultar');
+    var pub = document.getElementById('tempPub'), nota = document.getElementById('tempNota');
+    var ocultar = document.getElementById('tempOcultar');
     var opciones = menu.querySelectorAll('[data-temp]');
-    var inicial = '';
-    for (var k = 0; k < TEMPS.length; k++) if (document.body.classList.contains('temp-' + TEMPS[k])) inicial = TEMPS[k];
-    var vista = inicial;
+    var vista = '', publicada = '', db = null, admin = false, guardando = false;
 
-    function pon(c, v){ try{ if (v === null) localStorage.removeItem(c); else localStorage.setItem(c, v); }catch(e){} }
-    function lee(c){ try{ return localStorage.getItem(c); }catch(e){ return null; } }
+    function pon(k, v){ try{ if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); }catch(e){} }
+    function lee(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+
     function pinta(t){
       for (var i = 0; i < TEMPS.length; i++) document.body.classList.remove('temp-' + TEMPS[i]);
       if (t) document.body.classList.add('temp-' + t);
@@ -744,9 +963,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
     function marca(){
       nom.textContent = NOMBRES[vista] || 'Ninguna';
       [].forEach.call(opciones, function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-temp') === vista)); });
-      nota.textContent = vista === inicial
-        ? 'Es la temporada publicada en la página.'
-        : 'Prueba visible solo en este dispositivo.';
+      pub.disabled = !admin || !db || guardando || vista === publicada;
+      nota.className = 'temp-sel-nota';
+      if (!admin || !db) nota.textContent = 'Prueba visible solo en este dispositivo.';
+      else if (vista === publicada) nota.textContent = 'Es la temporada que ven todos los visitantes.';
+      else nota.textContent = 'Prueba local. Pulsa publicar para que la vean todos.';
     }
     function abre(v){ menu.hidden = !v; btn.setAttribute('aria-expanded', String(v)); }
 
@@ -766,12 +987,38 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
     });
     ocultar.addEventListener('click', function(e){
       e.preventDefault(); pon('l1835.tempadmin', null); pon('l1835.temp', null);
-      vista = inicial; pinta(vista); abre(false); sel.hidden = true;
+      vista = publicada; pinta(vista); abre(false); sel.hidden = true;
     });
+
+    pub.addEventListener('click', function(){
+      if (!db || guardando) return;
+      var t = vista;
+      guardando = true; pub.disabled = true; nota.textContent = 'Publicando.';
+      db.doc('catalogo/temporada').set({activa: t}).then(function(){
+        publicada = t; pon('l1835.temp', null);
+        nota.textContent = 'Publicada. Ya la ven todos.'; nota.className = 'temp-sel-nota ok';
+      }, function(){
+        nota.textContent = 'No se pudo publicar.'; nota.className = 'temp-sel-nota bad';
+      }).then(function(){ guardando = false; pub.disabled = (vista === publicada); });
+    });
+
+    if (!window.claude || typeof window.claude.use !== 'function') return;
+    Promise.all([window.claude.use('db'), window.claude.use('user')]).then(function(r){
+      var user = r[1]; db = r[0];
+      if (!db) return false;
+      db.doc('catalogo/temporada').onSnapshot(function(s){
+        var d = s.exists ? s.data() : null;
+        publicada = (d && typeof d.activa === 'string') ? d.activa : '';
+        if (lee('l1835.temp') === null){ vista = publicada; pinta(vista); }
+        marca();
+      }, function(){});
+      return user ? user.canEdit() : false;
+    }).then(function(ok){
+      if (ok){ admin = true; sel.hidden = false; }
+      marca();
+    }).catch(function(){});
   });
 })();
 </script>
 
 </body></html>
-</body>
-</html>
